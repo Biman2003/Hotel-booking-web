@@ -1,0 +1,182 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Luxury Hotel Management API",
+    "description": "API Documentation for the Hotel Management System Backend",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "http://localhost:5000/api/v1",
+      "description": "Local Development Server"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
+    }
+  },
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "paths": {
+    "/auth/register": {
+      "post": {
+        "summary": "Register a new user",
+        "tags": [
+          "Authentication"
+        ],
+        "security": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "firstName": {
+                    "type": "string",
+                    "example": "first name"
+                  },
+                  "lastName": {
+                    "type": "string",
+                    "example": "last name"
+                  },
+                  "email": {
+                    "type": "string",
+                    "example": "[EMAIL_ADDRESS]"
+                  },
+                  "password": {
+                    "type": "string",
+                    "example": "password123"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "User created successfully"
+          }
+        }
+      }
+    },
+    "/auth/login": {
+      "post": {
+        "summary": "Login user",
+        "tags": [
+          "Authentication"
+        ],
+        "security": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "example": "[EMAIL_ADDRESS]"
+                  },
+                  "password": {
+                    "type": "string",
+                    "example": "[PASSWORD]"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Logged in successfully"
+          }
+        }
+      }
+    },
+    "/hotels": {
+      "get": {
+        "summary": "Get all hotels",
+        "tags": [
+          "Hotels"
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "List of all hotels"
+          }
+        }
+      },
+      "post": {
+        "summary": "Create a new hotel",
+        "tags": [
+          "Hotels"
+        ],
+        "responses": {
+          "201": {
+            "description": "Hotel created successfully"
+          }
+        }
+      }
+    },
+    "/rooms": {
+      "get": {
+        "summary": "Get all rooms",
+        "tags": [
+          "Rooms"
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "List of all rooms"
+          }
+        }
+      }
+    },
+    "/bookings": {
+      "post": {
+        "summary": "Create a new booking",
+        "tags": [
+          "Bookings"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "room": {
+                    "type": "string",
+                    "example": "64abcdef1234567890abcdef"
+                  },
+                  "checkInDate": {
+                    "type": "string",
+                    "example": "2024-12-01T15:00:00Z"
+                  },
+                  "checkOutDate": {
+                    "type": "string",
+                    "example": "2024-12-05T11:00:00Z"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Booking created successfully"
+          }
+        }
+      }
+    }
+  }
+}

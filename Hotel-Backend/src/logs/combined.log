@@ -1,0 +1,640 @@
+2026-08-08 04:36:06 info: Server running in development mode on port 5000
+2026-08-08 04:36:36 error: Error: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-08-08 04:40:16 info: Server running in development mode on port 5000
+2026-08-08 04:40:46 info: Server running in development mode on port 5000
+2026-08-08 04:40:49 info: Server running in development mode on port 5000
+2026-08-08 04:40:50 info: Server running in development mode on port 5000
+2026-08-08 04:40:52 info: Server running in development mode on port 5000
+2026-08-08 04:41:09 info: Server running in development mode on port 5000
+2026-08-08 04:41:11 info: Server running in development mode on port 5000
+2026-08-08 04:41:13 info: Server running in development mode on port 5000
+2026-08-08 04:41:15 info: Server running in development mode on port 5000
+2026-08-08 04:41:26 info: Server running in development mode on port 5000
+2026-08-08 04:41:28 info: Server running in development mode on port 5000
+2026-08-08 04:41:37 info: Server running in development mode on port 5000
+2026-08-08 04:42:07 error: Error: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-08-08 04:43:12 info: Server running in development mode on port 5000
+2026-08-08 04:43:14 info: Server running in development mode on port 5000
+2026-08-08 04:43:16 info: Server running in development mode on port 5000
+2026-08-08 04:43:18 info: Server running in development mode on port 5000
+2026-08-08 04:43:36 info: Server running in development mode on port 5000
+2026-08-08 04:43:38 info: Server running in development mode on port 5000
+2026-08-08 04:43:41 info: Server running in development mode on port 5000
+2026-08-08 04:43:43 info: Server running in development mode on port 5000
+2026-08-08 04:43:52 info: Server running in development mode on port 5000
+2026-08-08 04:43:54 info: Server running in development mode on port 5000
+2026-08-08 04:44:02 info: Server running in development mode on port 5000
+2026-08-08 04:44:32 error: Error: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-08-08 04:45:00 info: Server running in development mode on port 5000
+2026-08-08 04:45:02 info: Server running in development mode on port 5000
+2026-08-08 04:45:32 error: Error: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-08-08 05:10:20 info: Server running in development mode on port 5000
+2026-08-08 05:10:50 error: Error: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-08-08 05:13:27 info: Server running in development mode on port 5000
+2026-08-08 05:13:57 error: Error: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-08-08 22:15:53 info: Server running in development mode on port 5000
+2026-08-08 22:16:23 error: Error: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-08-08 23:06:38 info: Server running in development mode on port 5000
+2026-08-08 23:07:07 info: Server running in development mode on port 5000
+2026-08-08 23:07:09 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-08 23:07:10 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:51052/
+2026-08-09 01:34:22 info: Server running in development mode on port 5000
+2026-08-09 01:34:24 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 01:34:25 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:57387/
+2026-08-09 01:41:26 info: Server running in development mode on port 5000
+2026-08-09 01:41:28 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 01:41:29 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:51541/
+2026-08-09 01:41:42 error: error - Cannot set property query of #<IncomingMessage> which has only a getter - 
+TypeError: Cannot set property query of #<IncomingMessage> which has only a getter
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\express-mongo-sanitize\index.js:113:18
+    at Array.forEach (<anonymous>)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\express-mongo-sanitize\index.js:110:44
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:342:13)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:297:9
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+    at cookieParser (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\cookie-parser\index.js:57:14)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+2026-08-09 01:41:56 info: Server running in development mode on port 5000
+2026-08-09 01:41:58 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 01:41:59 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:54444/
+2026-08-09 01:42:05 error: error - Cannot set property query of #<IncomingMessage> which has only a getter - 
+TypeError: Cannot set property query of #<IncomingMessage> which has only a getter
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\xss-clean\lib\index.js:8:30
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:342:13)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:297:9
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+    at cookieParser (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\cookie-parser\index.js:57:14)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:342:13)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:297:9
+2026-08-09 01:42:14 info: Server running in development mode on port 5000
+2026-08-09 01:42:16 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 01:42:17 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:50609/
+2026-08-09 01:44:23 error: error - next is not a function - 
+TypeError: next is not a function
+    at model.Query.<anonymous> (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/models/User.js:105:3)
+    at Kareem.execPre (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\kareem\index.js:59:39)
+    at _executePreHooks (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4871:33)
+    at maybeTracedQueryExec (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4800:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 01:44:24 error: error - next is not a function - 
+TypeError: next is not a function
+    at model.Query.<anonymous> (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/models/User.js:105:3)
+    at Kareem.execPre (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\kareem\index.js:59:39)
+    at _executePreHooks (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4871:33)
+    at maybeTracedQueryExec (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4800:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 01:52:19 info: Server running in development mode on port 5000
+2026-08-09 01:52:21 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 01:52:22 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:62685/
+2026-08-09 01:56:14 info: Server running in development mode on port 5000
+2026-08-09 01:56:16 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 01:56:17 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:61753/
+2026-08-09 01:56:53 error: error - next is not a function - 
+TypeError: next is not a function
+    at model.Query.<anonymous> (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/models/User.js:105:3)
+    at Kareem.execPre (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\kareem\index.js:59:39)
+    at _executePreHooks (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4871:33)
+    at maybeTracedQueryExec (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4800:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 01:56:54 error: error - next is not a function - 
+TypeError: next is not a function
+    at model.Query.<anonymous> (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/models/User.js:105:3)
+    at Kareem.execPre (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\kareem\index.js:59:39)
+    at _executePreHooks (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4871:33)
+    at maybeTracedQueryExec (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4800:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 01:56:55 error: error - next is not a function - 
+TypeError: next is not a function
+    at model.Query.<anonymous> (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/models/User.js:105:3)
+    at Kareem.execPre (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\kareem\index.js:59:39)
+    at _executePreHooks (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4871:33)
+    at maybeTracedQueryExec (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4800:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 01:56:56 error: error - next is not a function - 
+TypeError: next is not a function
+    at model.Query.<anonymous> (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/models/User.js:105:3)
+    at Kareem.execPre (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\kareem\index.js:59:39)
+    at _executePreHooks (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4871:33)
+    at maybeTracedQueryExec (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4800:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 01:58:05 error: error - next is not a function - 
+TypeError: next is not a function
+    at model.Query.<anonymous> (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/models/User.js:105:3)
+    at Kareem.execPre (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\kareem\index.js:59:39)
+    at _executePreHooks (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4871:33)
+    at maybeTracedQueryExec (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\query.js:4800:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:00:35 info: Server running in development mode on port 5000
+2026-08-09 02:00:37 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:00:38 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:49320/
+2026-08-09 02:00:49 info: Server running in development mode on port 5000
+2026-08-09 02:00:51 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:00:52 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:54002/
+2026-08-09 02:01:04 info: Server running in development mode on port 5000
+2026-08-09 02:01:06 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:01:06 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:54688/
+2026-08-09 02:02:28 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:02:29 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:02:30 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:05:20 info: Server running in development mode on port 5000
+2026-08-09 02:05:22 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:05:22 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:51718/
+2026-08-09 02:05:29 info: Server running in development mode on port 5000
+2026-08-09 02:05:32 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:05:32 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:57432/
+2026-08-09 02:05:40 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:05:40 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:05:52 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:05:52 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:05:56 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:06:10 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:06:19 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:08:02 info: Server running in development mode on port 5000
+2026-08-09 02:08:04 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:08:05 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:50386/
+2026-08-09 02:08:16 info: Server running in development mode on port 5000
+2026-08-09 02:08:18 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:08:19 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:49452/
+2026-08-09 02:08:25 info: Server running in development mode on port 5000
+2026-08-09 02:08:27 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:08:28 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:55586/
+2026-08-09 02:08:48 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:08:50 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:11:02 error: fail - There is no user with that email address. - 
+Error: There is no user with that email address.
+    at AuthService.forgotPassword (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:70:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:78:22
+2026-08-09 02:14:53 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:14:53 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:14:53 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:14:53 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:14:56 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:15:12 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:15:19 error: fail - There is no user with that email address. - 
+Error: There is no user with that email address.
+    at AuthService.forgotPassword (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:70:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:78:22
+2026-08-09 02:15:26 error: fail - There is no user with that email address. - 
+Error: There is no user with that email address.
+    at AuthService.forgotPassword (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:70:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:78:22
+2026-08-09 02:15:30 error: fail - There is no user with that email address. - 
+Error: There is no user with that email address.
+    at AuthService.forgotPassword (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:70:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:78:22
+2026-08-09 02:15:44 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:15:53 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:15:54 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:27:25 info: Server running in development mode on port 5000
+2026-08-09 02:27:27 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:27:28 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:51540/
+2026-08-09 02:28:00 info: Server running in development mode on port 5000
+2026-08-09 02:28:02 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:28:03 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:64261/
+2026-08-09 02:28:15 info: Server running in development mode on port 5000
+2026-08-09 02:28:17 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:28:18 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:53143/
+2026-08-09 02:28:34 info: Server running in development mode on port 5000
+2026-08-09 02:28:36 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:28:37 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:62565/
+2026-08-09 02:28:56 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:28:56 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:28:56 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:28:56 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:30:20 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 02:47:08 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:342:13)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:297:9
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:186:3)
+    at router (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:60:12)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+2026-08-09 02:47:08 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:342:13)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:297:9
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:186:3)
+    at router (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:60:12)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+2026-08-09 02:47:15 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 02:47:15 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 02:47:15 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 02:47:15 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 02:56:48 info: Server running in development mode on port 5000
+2026-08-09 02:56:50 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:56:51 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:59247/
+2026-08-09 02:57:23 info: Server running in development mode on port 5000
+2026-08-09 02:57:25 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:57:26 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:59266/
+2026-08-09 02:57:34 info: Server running in development mode on port 5000
+2026-08-09 02:57:36 warn: Failed to connect to local MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017. Starting Memory Server...
+2026-08-09 02:57:37 info: In-Memory MongoDB Connected: mongodb://127.0.0.1:56129/
+2026-08-09 02:57:52 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:57:52 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:57:52 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:57:52 error: fail - The user belonging to this token does no longer exist. - 
+Error: The user belonging to this token does no longer exist.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:27:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+2026-08-09 02:58:30 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 03:16:59 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:16:59 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:21:23 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:21:23 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:21:23 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:21:23 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:22:20 error: fail - Incorrect email or password - 
+Error: Incorrect email or password
+    at AuthService.login (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:46:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/controllers/authController.js:37:18
+2026-08-09 03:22:32 error: error - E11000 duplicate key error collection: test.users index: email_1 dup key: { email: "ami45@gmail.com" } - 
+MongoServerError: E11000 duplicate key error collection: test.users index: email_1 dup key: { email: "ami45@gmail.com" }
+    at InsertOneOperation.handleOk (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at executeOperationWithRetries (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongodb\lib\operations\execute_operation.js:194:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async executeOperation (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongodb\lib\operations\execute_operation.js:83:16)
+    at async Collection.insertOne (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\model.js:435:16)
+    at async maybeTracedSave (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\model.js:676:7)
+    at async model.create (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\mongoose\lib\model.js:2764:5)
+    at async UserRepository.create (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/repositories/BaseRepository.js:7:12)
+    at async AuthService.register (file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/services/AuthService.js:26:18)
+2026-08-09 03:48:52 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:48:52 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:48:52 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:48:52 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:48:56 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:48:56 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:48:56 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:48:56 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:49:33 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:49:34 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:49:34 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
+2026-08-09 03:49:34 error: fail - You are not logged in! Please log in to get access. - 
+Error: You are not logged in! Please log in to get access.
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/middlewares/authMiddleware.js:15:17
+    at file:///C:/Users/singh/Desktop/Project/Hotel-Management-System/Hotel-Backend/src/utils/asyncHandler.js:2:19
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\singh\Desktop\Project\Hotel-Management-System\Hotel-Backend\node_modules\router\index.js:291:5)
