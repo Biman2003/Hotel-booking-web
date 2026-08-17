@@ -1,7 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import api from '../services/api';
-import Navbar from '../components/common/Navbar';
-import Footer from '../components/common/footer';
 import RoomCard from '../components/rooms/RoomCard';
 import RoomFilter from '../components/rooms/RoomFilter';
 import { Wifi, Tv, Bath, Coffee, Wind, Check } from 'lucide-react';
@@ -25,7 +23,6 @@ const Rooms = () => {
   }, []);
   return (
     <div className="min-h-screen bg-[#FDFBF7] font-sans pb-20">
-      <Navbar />
 
       {/* Page Header */}
       <section className="relative h-[45vh] w-full flex items-center justify-center bg-[url('https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center bg-no-repeat before:content-[''] before:absolute before:inset-0 before:bg-black/50">
@@ -74,7 +71,6 @@ const Rooms = () => {
         </main>
       </div>
 
-      <Footer />
     </div>
   );
 };

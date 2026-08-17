@@ -1,6 +1,4 @@
 import React from 'react';
-import Navbar from '../components/common/Navbar';
-import Footer from '../components/common/footer';
 import ContactInfo from '../components/contact/ContactInfo';
 import ContactForm from '../components/contact/ContactForm';
 import Map from '../components/contact/Map';
@@ -9,7 +7,6 @@ import FAQ from '../components/contact/FAQ';
 const Contact = () => {
   return (
     <div className="min-h-screen bg-[#FDFBF7] font-sans">
-      <Navbar />
 
       {/* Hero Section */}
       <section className="relative h-[40vh] w-full flex items-center justify-center bg-[url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=1780&auto=format&fit=crop')] bg-cover bg-center before:content-[''] before:absolute before:inset-0 before:bg-black/50">
@@ -38,7 +35,6 @@ const Contact = () => {
       <Map />
       <FAQ />
 
-      <Footer />
     </div>
   );
 };

@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import api from '../services/api';
-import Navbar from '../components/common/Navbar';
 import { 
   MapPin, Star, Wifi, Coffee, Waves, Dumbbell, 
   Share, Heart, Check, Users, BedDouble, ArrowLeft,
@@ -48,7 +47,6 @@ const HotelDetails = () => {
 
   return (
     <div className="min-h-screen bg-[#FDFBF7] font-sans pb-20">
-      <Navbar />
 
       <main className="max-w-7xl mx-auto px-4 lg:px-20 mt-28">
         {/* Breadcrumb & Top Actions */}

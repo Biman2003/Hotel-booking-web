@@ -1,6 +1,5 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
-import Navbar from '../components/common/Navbar';
 import { 
   ArrowLeft, Share, Heart, Clock, CheckCircle2, 
   Tag, Info, Gift, Check
@@ -38,7 +37,6 @@ const OfferDetails = () => {
 
   return (
     <div className="min-h-screen bg-[#FDFBF7] font-sans pb-20">
-      <Navbar />
 
       <main className="max-w-7xl mx-auto px-4 lg:px-20 mt-28">
         {/* Breadcrumb & Actions */}

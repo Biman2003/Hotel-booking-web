@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { Mail, Lock, ArrowRight } from 'lucide-react';
-import Navbar from '../components/common/Navbar';
+import { Mail, Lock, ArrowRight, Eye, EyeOff } from 'lucide-react';
 
 const Login = () => {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
   const navigate = useNavigate();
@@ -23,8 +23,9 @@ const Login = () => {
     setError('');
     setLoading(true);
     try {
-      await login(email, password);
+      const user = await login(email, password);
       navigate('/');
+
     } catch (err) {
       setError(err.response?.data?.message || 'Failed to sign in. Please check your credentials.');
     } finally {
@@ -34,7 +35,6 @@ const Login = () => {
 
   return (
     <div className="min-h-screen flex flex-col font-sans bg-[#FDFBF7]">
-      <Navbar />
       
       <div className="flex-1 flex items-center justify-center pt-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-md w-full space-y-8 bg-white p-10 rounded-2xl shadow-xl border border-gray-100">
@@ -75,13 +75,24 @@ const Login = () => {
                     <Lock className="h-5 w-5 text-gray-400" />
                   </div>
                   <input
-                    type="password"
+                    type={showPassword ? 'text' : 'password'}
                     required
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
-                    className="appearance-none block w-full pl-10 pr-3 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-1 focus:ring-[#C19B76] focus:border-[#C19B76] transition-colors sm:text-sm bg-gray-50"
+                    className="appearance-none block w-full pl-10 pr-10 py-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-1 focus:ring-[#C19B76] focus:border-[#C19B76] transition-colors sm:text-sm bg-gray-50"
                     placeholder="Enter your password"
                   />
+                  <button
+                    type="button"
+                    onClick={() => setShowPassword(!showPassword)}
+                    className="absolute inset-y-0 right-0 pr-3 flex items-center"
+                  >
+                    {showPassword ? (
+                      <EyeOff className="h-5 w-5 text-gray-400 hover:text-gray-600" />
+                    ) : (
+                      <Eye className="h-5 w-5 text-gray-400 hover:text-gray-600" />
+                    )}
+                  </button>
                 </div>
                 
                 <div className="flex items-center justify-end mt-2">

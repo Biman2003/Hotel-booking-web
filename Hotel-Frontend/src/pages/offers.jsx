@@ -1,6 +1,4 @@
 import React from 'react';
-import Navbar from '../components/common/Navbar';
-import Footer from '../components/common/footer';
 import OfferBanner from '../components/offers/OfferBanner';
 import OfferFilter from '../components/offers/OfferFilter';
 import OfferCard from '../components/offers/OfferCard';
@@ -47,7 +45,6 @@ const offersData = [
 const Offers = () => {
   return (
     <div className="min-h-screen bg-[#FDFBF7] font-sans">
-      <Navbar />
       
       <OfferBanner />
 
@@ -61,7 +58,6 @@ const Offers = () => {
         </div>
       </main>
 
-      <Footer />
     </div>
   );
 };

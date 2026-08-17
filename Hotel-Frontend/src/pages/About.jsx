@@ -1,6 +1,4 @@
 import React from 'react';
-import Navbar from '../components/common/Navbar';
-import Footer from '../components/common/footer';
 import OurStory from '../components/about/OurStory';
 import Stats from '../components/about/Stats';
 import Mission from '../components/about/Mission';
@@ -11,7 +9,6 @@ import { Award } from 'lucide-react';
 const About = () => {
   return (
     <div className="min-h-screen bg-[#FDFBF7] font-sans">
-      <Navbar />
 
       {/* Hero Section */}
       <section className="relative h-[50vh] md:h-[60vh] w-full flex items-center justify-center bg-[url('https://images.unsplash.com/photo-1542314831-c6a4d27ce66f?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center bg-fixed before:content-[''] before:absolute before:inset-0 before:bg-black/50">
@@ -56,7 +53,6 @@ const About = () => {
         </div>
       </section>
 
-      <Footer />
     </div>
   );
 };

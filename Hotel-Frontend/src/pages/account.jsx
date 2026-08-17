@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
-import Navbar from '../components/common/Navbar';
 import Sidebar from '../components/account/Sidebar';
 import ProfileView from '../components/account/ProfileView';
 import BookingHistory from '../components/account/BookingHistory';
@@ -31,7 +30,6 @@ const Account = () => {
 
   return (
     <div className="min-h-screen bg-[#FDFBF7] font-sans pb-20">
-      <Navbar />
 
       {/* Header Background */}
       <div className="h-32 bg-slate-900 w-full mt-16 absolute top-0 left-0 z-0"></div>

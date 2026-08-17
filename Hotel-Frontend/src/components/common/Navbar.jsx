@@ -44,19 +44,27 @@ const Navbar = () => {
 
         {/* Logo */}
         <div
-          className="flex flex-col items-center justify-center cursor-pointer group pr-4 md:pr-8"
+          className="flex items-center cursor-pointer group pr-4 md:pr-8"
           onClick={() => window.location.href = '/'}
         >
           <img
-            src="/images/logo_transparent.png"
+            src="/images/Logo.png"
             alt="KEYR Logo"
-            className="h-10 md:h-12 w-auto object-contain transition-transform group-hover:scale-105"
+            className="h-10 md:h-12 w-auto object-contain transition-transform group-hover:scale-105 mr-2 md:mr-3"
             style={{
               filter: isScrolled || isMobileMenuOpen
                 ? 'brightness(0) contrast(1.2)'
                 : 'brightness(1.5) contrast(1.1) drop-shadow(0px 2px 4px rgba(0,0,0,0.5))'
             }}
           />
+          <div className="flex flex-col items-start">
+            <span className={`font-bold text-2xl md:text-3xl tracking-wider leading-none ${isScrolled || isMobileMenuOpen ? 'text-[#001f82]' : 'text-white drop-shadow-md'}`}>
+              K E Y R
+            </span>
+            <span className={`text-[9px] md:text-[10px] font-medium tracking-[0.1em] md:tracking-[0.15em] uppercase mt-1 ${isScrolled || isMobileMenuOpen ? 'text-[#0073e6]' : 'text-gray-200 drop-shadow-md'}`}>
+              Keep Exploring Your Retreats
+            </span>
+          </div>
         </div>
 
         {/* Desktop Navigation */}

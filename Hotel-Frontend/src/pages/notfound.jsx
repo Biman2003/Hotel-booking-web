@@ -1,12 +1,10 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import Navbar from '../components/common/Navbar';
 import { Compass, ArrowLeft } from 'lucide-react';
 
 const NotFound = () => {
   return (
     <div className="min-h-screen bg-[#FDFBF7] font-sans flex flex-col">
-      <Navbar />
       
       {/* Header Background */}
       <div className="h-20 bg-slate-900 w-full mt-16 absolute top-0 left-0 z-0"></div>

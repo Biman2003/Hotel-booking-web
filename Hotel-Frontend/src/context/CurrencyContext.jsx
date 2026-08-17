@@ -105,7 +105,7 @@ export const CurrencyProvider = ({ children }) => {
   const formatPrice = (usdAmount) => {
     if (usdAmount === undefined || usdAmount === null) return '';
     const convertedAmount = usdAmount * exchangeRate;
-    return new Intl.NumberFormat(undefined, {
+    return new Intl.NumberFormat('en-US', {
       style: 'currency',
       currency: currencyCode,
       maximumFractionDigits: 0,

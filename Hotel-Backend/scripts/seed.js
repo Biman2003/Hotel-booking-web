@@ -2,6 +2,7 @@ import mongoose from 'mongoose';
 import dotenv from 'dotenv';
 import Hotel from '../src/models/Hotel.js';
 import Room from '../src/models/Room.js';
+import User from '../src/models/User.js';
 
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -60,6 +61,7 @@ const seedDB = async () => {
 
     await Hotel.deleteMany();
     await Room.deleteMany();
+    await User.deleteMany();
     console.log('Existing data cleared');
 
     const createdHotels = await Hotel.insertMany(hotels);

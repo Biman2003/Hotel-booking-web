@@ -6,18 +6,17 @@ const Footer = () => {
   return (
     <footer className="bg-slate-900 text-gray-300 py-16 font-sans">
       <div className="max-w-7xl mx-auto px-4 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
-        
+
         {/* Brand */}
         <div>
-          <div className="flex flex-col items-start cursor-pointer group mb-6">
-            <Crown size={28} className="text-[#D4AF37] mb-2" />
-            <h1 className="text-2xl font-serif text-white tracking-widest leading-none">
-              LUXESTAY
-            </h1>
-            <div className="flex items-center mt-2 space-x-2">
-              <div className="h-[1px] w-6 bg-[#D4AF37]"></div>
-              <span className="text-[#D4AF37] text-xs tracking-[0.2em] font-medium uppercase">
-                Hotels & Resorts
+          <div className="flex items-center cursor-pointer group mb-6">
+            <img src="/images/Logo.png" alt="KEYR Logo" className="h-12 w-auto object-contain mr-3" />
+            <div className="flex flex-col items-start">
+              <h1 className="text-3xl font-bold text-white tracking-wider leading-none">
+                K E Y R
+              </h1>
+              <span className="text-gray-300 text-[10px] tracking-[0.15em] font-medium uppercase mt-1">
+                Keep Exploring Your Retreats
               </span>
             </div>
           </div>
@@ -55,41 +54,22 @@ const Footer = () => {
           <ul className="space-y-4">
             <li className="flex items-start space-x-3">
               <MapPin size={20} className="text-[#D4AF37] flex-shrink-0 mt-0.5" />
-              <span>123 Ocean View Drive, Paradise Island, Maldives</span>
+              <span>location</span>
             </li>
             <li className="flex items-center space-x-3">
               <Phone size={20} className="text-[#D4AF37] flex-shrink-0" />
-              <span>+1 (555) 123-4567</span>
+              <span>phone number</span>
             </li>
             <li className="flex items-center space-x-3">
               <Mail size={20} className="text-[#D4AF37] flex-shrink-0" />
-              <span>info@luxestay.com</span>
+              <span>email id</span>
             </li>
           </ul>
         </div>
-
-        {/* Newsletter */}
-        <div>
-          <h4 className="text-white font-serif text-lg mb-6">Newsletter</h4>
-          <p className="text-sm text-gray-400 mb-4">Subscribe to our newsletter for exclusive offers and updates.</p>
-          <form className="space-y-3">
-            <input 
-              type="email" 
-              placeholder="Your email address" 
-              className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#D4AF37] transition-colors"
-            />
-            <button 
-              type="button" 
-              className="w-full bg-[#C19B76] hover:bg-[#D4AF37] text-white px-6 py-3 rounded-lg font-semibold transition-colors uppercase tracking-wider text-sm"
-            >
-              Subscribe
-            </button>
-          </form>
-        </div>
       </div>
-      
+
       <div className="max-w-7xl mx-auto px-4 lg:px-8 mt-16 pt-8 border-t border-white/10 text-center text-sm text-gray-500">
-        <p>&copy; {new Date().getFullYear()} LuxeStay Hotels & Resorts. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} KEYR Hotels & Retreats. All rights reserved.</p>
       </div>
     </footer>
   );

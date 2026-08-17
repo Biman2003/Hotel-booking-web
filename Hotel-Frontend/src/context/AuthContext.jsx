@@ -33,7 +33,7 @@ export const AuthProvider = ({ children }) => {
       const response = await api.post('/auth/login', { email, password });
       const user = response.data.data.user;
       setCurrentUser(user);
-      return true;
+      return user;
     } catch (error) {
       console.error("Login Error:", error);
       throw error;

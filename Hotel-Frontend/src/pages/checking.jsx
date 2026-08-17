@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate, useSearchParams, Link } from 'react-router-dom';
 import api from '../services/api';
-import Navbar from '../components/common/Navbar';
 import CheckoutForm from '../components/booking/Checkout';
 import PaymentForm from '../components/booking/PaymentForm';
 import BookingSummary from '../components/booking/BookingSummary';
@@ -101,7 +100,6 @@ const Checkout = () => {
 
   return (
     <div className="min-h-screen bg-[#FDFBF7] font-sans pb-20">
-      <Navbar />
 
       {/* Header Background */}
       <div className="h-32 bg-slate-900 w-full mt-16 absolute top-0 left-0 z-0"></div>
